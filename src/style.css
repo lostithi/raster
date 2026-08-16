@@ -476,6 +476,28 @@ body::before {
   overflow: auto;
   padding: 1rem;
   max-height: min(70vh, 720px);
+  display: grid;
+  place-items: center;
+}
+
+.stipple-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  animation: fade 0.35s var(--ease);
+}
+
+.progress {
+  height: 3px;
+  background: rgba(26, 255, 176, 0.12);
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: var(--phosphor);
+  transition: width 0.12s linear;
 }
 
 .ascii-out {
